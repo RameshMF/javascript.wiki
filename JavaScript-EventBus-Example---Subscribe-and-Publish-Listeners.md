@@ -6,6 +6,8 @@ Every subscriber can subscribe to a specific event. A subscriber will be notifie
 
 A publisher can publish events on the event bus when something happens.
 
+For the best learning experience, I highly recommended that you open a console (which, in Chrome and Firefox, can be done by pressing Ctrl+Shift+I), navigate to the "console" tab, copy-and-paste each JavaScript code example from this article, and run it by pressing the Enter/Return key.
+
 # Event bus implementation
 ## Subscribe
 In this implementation, a subscriber is a simple listener function or a callback function. The function is called when the event of interest is published in the event bus.
