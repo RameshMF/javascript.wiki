@@ -19,7 +19,7 @@ function User(){
 }
 ```
 To test, we need to create JSON object in JavaScript like:
-``json
+```json
 var json2 = {
     "post" : {
         "id" : "1",
@@ -48,7 +48,48 @@ function demo(){
 
 demo();
 ```
-Output:
+# Complete Code and Output
+```javascript
+function Post(){
+    this.id = "";
+    this.title = "";
+    this.description = "";
+    this.postedUser = new User();
+}
+
+function User(){
+    this.id="";
+    this.name = "";
+    this.age = "";
+}
+
+var json2 = {
+    "post" : {
+        "id" : "1",
+        "title" : "post title",
+        "description" : "post description",
+        "postedUser" : {
+            "id" : "1",
+            "name" : "Ramesh",
+            "age" : "29"
+        }
+    }
+}
+
+function demo(){
+    // parse to json string
+    var jsonStr = JSON.stringify(json2);
+
+    // parse json string into JavaScript Object
+    var object = JSON.parse(jsonStr);
+
+    console.log(object);
+    console.log(object.getTitle());
+}
+
+demo();
+```
+
 
 diagram here
 
