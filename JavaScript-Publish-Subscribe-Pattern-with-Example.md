@@ -2,7 +2,9 @@ In this article, I show you how to create and use public/subscribe pattern in Ja
 
 The Publisher/Subscriber pattern, or “PubSub” for short, is a pattern that allows us to create modules that can communicate with each other without depending directly on each other. It’s a great pattern for decoupling our application and is quite common in JavaScript.
 
-Let's first write a code to design Publish/Subscribe Pattern.
+For the best learning experience, I highly recommended that you open a console (which, in Chrome and Firefox, can be done by pressing Ctrl+Shift+I), navigate to the "console" tab, copy-and-paste each JavaScript code example from this article, and run it by pressing the Enter/Return key.
+
+Let's first write a code to design the Publish/Subscribe Pattern.
 
 # Publish/Subscribe Pattern Implementation
 ```javascript
@@ -31,7 +33,7 @@ var events = {
     }
 }
 ```
-# Usage
+## Usage
 Here, multiple subscribers are subscribing to single event "event1".
 ```javascript
 function test(){
@@ -57,7 +59,7 @@ function test(){
 
 test();
 ```
-# Output
+## Output
 ```
 subscriber1 subscribe to event1 -> some data
 subscriber2 subscribe to event1 -> some data
@@ -126,4 +128,11 @@ function test1(){
 }
 
 test1();
+```
+## Output
+```
+subscriber1 subscribe to event1 -> some data
+subscriber2 subscribe to event1 -> some data
+subscriber3 subscribe to event1 -> some data
+subscriber4 subscribe to event1 -> some data
 ```
